@@ -1,0 +1,57 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ medicine.name }}</title>
+    <link rel="stylesheet" href="{% static 'catalog/style.css' %}">
+</head>
+
+<body style="margin:0; position:relative;">
+
+<!-- Back Button Top Right -->
+<a href="{% url 'medicines' %}" 
+   style="
+   position:absolute;
+   top:20px;
+   right:30px;
+   text-decoration:none;
+   background:#4caf50;
+   color:white;
+   padding:6px 16px;
+   border-radius:20px;
+   font-size:14px;
+   ">
+   ← Back
+</a>
+
+<!-- Center Content -->
+<div style="
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+">
+
+    <h2 style="margin-bottom:25px;">💊 {{ medicine.name }}</h2>
+
+    <div style="
+        background:#f1f8f4;
+        padding:30px 40px;
+        border-radius:15px;
+        box-shadow:0 6px 18px rgba(0,0,0,0.1);
+        width:500px;
+        line-height:1.8;
+        text-align:left;
+    ">
+        <p><strong>Category:</strong> {{ medicine.category }}</p>
+        <p><strong>Ingredients:</strong> {{ medicine.ingredients }}</p>
+        <p><strong>Uses:</strong> {{ medicine.uses }}</p>
+        <p><strong>Dosage:</strong> {{ medicine.dosage }}</p>
+        <p><strong>Manufacturer:</strong> {{ medicine.manufacturer }}</p>
+    </div>
+
+</div>
+
+</body>
+</html>

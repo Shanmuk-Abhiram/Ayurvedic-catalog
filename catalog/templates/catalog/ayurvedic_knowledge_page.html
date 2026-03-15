@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ayurvedic Knowledge</title>
+   <style>
+    body{
+        margin:0;
+        font-family:"Segoe UI", sans-serif;
+        background:#e8f5e9;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        min-height:100vh;
+    }
+
+    .container{
+        width:70%;
+        min-height:85vh;
+        background:white;
+        padding:50px;
+        border-radius:20px;
+        box-shadow:0 20px 40px rgba(0,0,0,0.1);
+        display:flex;
+        flex-direction:column;
+        justify-content:space-between;
+        position:relative; /* ✅ Needed for absolute back button */
+    }
+
+    h2{
+        text-align:center;
+        color:#2e7d32;
+        margin-bottom:30px;
+        font-size:28px;
+    }
+
+    p{
+        line-height:1.9;
+        color:#444;
+        font-size:17px;
+        text-align:justify;
+    }
+
+    .pagination{
+        text-align:center;
+        margin-top:30px;
+    }
+
+    .pagination a{
+        text-decoration:none;
+        margin:0 10px;
+        padding:10px 18px;
+        background:#e8f5e9;
+        border-radius:8px;
+        color:#2e7d32;
+        font-weight:600;
+        font-size:16px;
+    }
+
+    .pagination a:hover{
+        background:#66bb6a;
+        color:white;
+    }
+
+    /* ✅ Styled back button like Research page */
+    .back {
+        position: absolute;
+        top: 20px;
+        right: 30px;
+        text-decoration: none;
+        background: #2e7d32;
+        color: white;
+        padding: 8px 20px;
+        border-radius: 25px;
+        font-size: 14px;
+        font-weight: 500;
+        transition: 0.2s ease;
+    }
+
+    .back:hover {
+        background: #1b5e20;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<a href="{% url 'dashboard' %}" class="back">← Back</a>
+
+<h2>📖 Ayurvedic Knowledge - Page {{ page }}</h2>
+
+{% if page == 1 %}
+
+<p>
+🌿 <strong>Ayurveda</strong> is one of the world’s oldest holistic healing systems, originating in India more than 
+5,000 years ago. The word Ayurveda comes from two Sanskrit terms — 
+<strong>“Ayur”</strong> (Life) and <strong>“Veda”</strong> (Knowledge or Science), meaning 
+<strong>“The Science of Life.”</strong>
+</p>
+
+<p>
+📜 Ayurveda was developed during the Vedic period by ancient sages (Rishis) who deeply studied nature, 
+human physiology, and the cosmic connection between body, mind, and environment. 
+Through meditation and observation, they understood that health is not merely the absence of disease, 
+but a state of complete physical, mental, emotional, and spiritual well-being.
+</p>
+
+<p>
+🌎 Unlike modern medicine, which often focuses on treating symptoms after disease appears, 
+Ayurveda emphasizes <strong>prevention</strong>, <strong>balance</strong>, and 
+<strong>natural living</strong>. It teaches that the human body is made up of the five 
+great elements (Pancha Mahabhutas):
+</p>
+
+<ul>
+    <li>🔥 Fire (Agni)</li>
+    <li>🌬 Air (Vayu)</li>
+    <li>💧 Water (Jala)</li>
+    <li>🌍 Earth (Prithvi)</li>
+    <li>🌌 Space (Akasha)</li>
+</ul>
+
+<p>
+These elements combine to form the biological energies known as Doshas, which regulate 
+all bodily functions. When these energies are in balance, a person experiences health and vitality. 
+When disturbed, illness develops.
+</p>
+
+<p>
+📚 The knowledge of Ayurveda was initially passed down orally from teacher to student 
+before being documented in classical texts. This system integrates:
+</p>
+
+<ul>
+    <li>🥗 Personalized diet and nutrition</li>
+    <li>🌿 Herbal medicine and natural remedies</li>
+    <li>🧘 Yoga and meditation</li>
+    <li>🕰 Daily routine (Dinacharya)</li>
+    <li>🌦 Seasonal discipline (Ritucharya)</li>
+    <li>🧼 Detoxification therapies</li>
+</ul>
+
+<p>
+✨ Ayurveda teaches that every individual is unique. Therefore, treatments are 
+customized according to a person’s body constitution (Prakriti), lifestyle, 
+and environmental factors. This personalized approach makes Ayurveda 
+a truly holistic and sustainable healthcare system.
+</p>
+
+<p>
+💚 Even after thousands of years, Ayurveda continues to guide millions of people 
+towards balanced living, natural healing, and long-term wellness.
+</p>
+{% elif page == 2 %}
+
+<p>
+📖 Ayurveda’s knowledge was systematically compiled into classical texts that form the backbone of its medical science. These ancient scriptures were written after centuries of observation, experimentation, and clinical practice.
+</p>
+
+<p>
+📜 The three major foundational texts, collectively known as the Brihat Trayi (The Great Trilogy), are:
+</p>
+
+<ul>
+<li>📘 Charaka Samhita</li>
+<li>🔪 Sushruta Samhita</li>
+<li>📗 Ashtanga Hridaya</li>
+</ul>
+
+<p>
+These texts explain the theoretical and practical aspects of Ayurveda in great detail. They describe anatomy, physiology, pathology, pharmacology, surgery, and preventive healthcare principles.
+</p>
+
+<p>
+📚 The classical Ayurvedic system includes important scientific concepts such as:
+</p>
+
+<ul>
+<li>🔥 Agni (Digestive Fire)</li>
+<li>🛡 Ojas (Vital Immunity Essence)</li>
+<li>⚖ Dosha Balance</li>
+<li>🌿 Dravyaguna (Herbal Pharmacology)</li>
+<li>🧠 Manas (Mind & Mental Health)</li>
+</ul>
+
+<p>
+These principles provide a complete framework for understanding disease development and recovery. The texts emphasize observation, logical reasoning, and personalized treatment rather than generalized prescriptions.
+</p>
+
+<p>
+✨ The preservation of this knowledge across thousands of years proves that Ayurveda is a well-structured and research-oriented healthcare system.
+</p>
+
+{% elif page == 3 %}
+
+<p>
+⚖ One of the most fundamental theories of Ayurveda is the Tridosha Theory. It explains that three biological energies govern all physical and mental processes in the human body.
+</p>
+
+<p>
+🌿 These three Doshas are:
+</p>
+
+<ul>
+<li>🌬 Vata – Principle of Movement</li>
+<li>🔥 Pitta – Principle of Transformation</li>
+<li>🌊 Kapha – Principle of Structure</li>
+</ul>
+
+<p>
+Each Dosha performs essential physiological functions. Together, they maintain harmony within the body. When balanced, they promote health; when imbalanced, they lead to disease.
+</p>
+
+<p>
+📚 The characteristics of each Dosha include:
+</p>
+
+<ul>
+<li>🌬 Vata controls breathing, circulation, and nerve impulses</li>
+<li>🔥 Pitta regulates digestion, metabolism, and body temperature</li>
+<li>🌊 Kapha maintains immunity, lubrication, and stability</li>
+</ul>
+
+<p>
+🧬 Every individual has a unique Dosha combination known as Prakriti (body constitution). This determines physical traits, mental tendencies, and disease susceptibility.
+</p>
+
+<p>
+✨ By understanding one’s Dosha type, Ayurveda provides personalized dietary, lifestyle, and therapeutic recommendations for optimal wellness.
+</p>
+
+{% elif page == 4 %}
+
+<p>
+🕰 Ayurveda strongly emphasizes prevention rather than cure. It teaches that disciplined daily habits and seasonal adaptation are essential for maintaining long-term health.
+</p>
+
+<p>
+🌅 The daily routine (Dinacharya) includes:
+</p>
+
+<ul>
+<li>🌄 Waking before sunrise</li>
+<li>🪥 Tongue cleaning and oil pulling</li>
+<li>🧘 Yoga and meditation</li>
+<li>🥗 Eating freshly prepared balanced meals</li>
+<li>💤 Proper sleep schedule</li>
+</ul>
+
+<p>
+🌦 Seasonal discipline (Ritucharya) ensures that lifestyle adjustments are made according to environmental changes.
+</p>
+
+<p>
+📚 Important preventive practices include:
+</p>
+
+<ul>
+<li>🧼 Panchakarma detoxification therapies</li>
+<li>🌿 Use of herbal tonics</li>
+<li>🛡 Strengthening immunity (Ojas)</li>
+<li>⚖ Maintaining Dosha balance</li>
+</ul>
+
+<p>
+These preventive strategies help remove toxins (Ama), improve digestion, enhance mental clarity, and strengthen the immune system.
+</p>
+
+<p>
+✨ Ayurveda teaches that small daily habits practiced consistently can prevent major diseases in the future.
+</p>
+
+{% elif page == 5 %}
+
+<p>
+🌍 In the modern world, Ayurveda has gained global recognition as a holistic and complementary healthcare system. Its principles align with preventive medicine and sustainable living.
+</p>
+
+<p>
+🔬 Modern research is exploring Ayurvedic approaches in areas such as:
+</p>
+
+<ul>
+<li>🛡 Immunity enhancement</li>
+<li>🧬 Metabolic health</li>
+<li>😌 Stress management</li>
+<li>🩺 Chronic disease prevention</li>
+</ul>
+
+<p>
+Ayurveda follows a holistic healing model that treats the body, mind, and spirit as interconnected systems rather than isolated parts.
+</p>
+
+<p>
+📚 Key holistic principles include:
+</p>
+
+<ul>
+<li>💚 Treating root causes instead of symptoms</li>
+<li>🌿 Using natural plant-based medicines</li>
+<li>🧘 Strengthening mind-body connection</li>
+<li>⚖ Maintaining harmony with nature</li>
+</ul>
+
+<p>
+Integrative hospitals and wellness centers now combine modern diagnostics with Ayurvedic therapies for comprehensive care.
+</p>
+
+<p>
+✨ Even today, Ayurveda continues to inspire millions toward balanced living, natural healing, and lifelong wellness.
+</p>
+
+{% endif %}
+
+<div class="pagination">
+    <a href="{% url 'ayurvedic_knowledge_page' 1 %}">1</a>
+    <a href="{% url 'ayurvedic_knowledge_page' 2 %}">2</a>
+    <a href="{% url 'ayurvedic_knowledge_page' 3 %}">3</a>
+    <a href="{% url 'ayurvedic_knowledge_page' 4 %}">4</a>
+    <a href="{% url 'ayurvedic_knowledge_page' 5 %}">5</a>
+</div>
+
+</div>
+
+</body>
+</html>

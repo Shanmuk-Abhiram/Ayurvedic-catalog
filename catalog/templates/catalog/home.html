@@ -1,0 +1,83 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ayurvedic Medicine Catalog</title>
+    <link rel="stylesheet" href="{% static 'catalog/style.css' %}">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="navbar">
+    <div class="logo">🌿 Ayurvedic Catalog</div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="{% url 'login' %}">Login</a>
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <h1>One Platform. All Ayurvedic Knowledge.</h1>
+    <p>
+        Explore traditional Ayurvedic medicines, medicinal herbs,
+        formulations, benefits, and natural healing practices —
+        all in one trusted digital platform.
+    </p>
+
+    <div class="hero-buttons">
+        <a href="{% url 'login' %}" class="btn solid">Login</a>
+        <a href="{% url 'register' %}" class="btn outline">Register</a>
+    </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="about" id="about">
+    <h2>About Ayurvedic Medicine Catalog</h2>
+    <p>
+        A centralized and user-friendly digital system designed to
+        preserve, organize, and provide access to authentic Ayurvedic
+        medicinal knowledge for students, practitioners, and researchers.
+    </p>
+
+    <div class="features">
+
+        <div class="feature-box">
+            <h3>🎯 Our Purpose</h3>
+            <p>
+                To preserve ancient Ayurvedic wisdom while enabling
+                modern access to medicinal herbs, treatments,
+                and holistic health practices.
+            </p>
+        </div>
+
+        <div class="feature-box">
+            <h3>⚙ How It Works</h3>
+            <p>
+                Browse herbs and medicines, understand their properties,
+                explore uses and formulations, and access verified
+                Ayurvedic knowledge digitally.
+            </p>
+        </div>
+
+        <div class="feature-box">
+            <h3>🔒 Secure & Reliable</h3>
+            <p>
+                User authentication ensures secure access,
+                controlled updates, and data integrity
+                for educational and research purposes.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>© 2026 Ayurvedic Medicine & Herbs Catalog</p>
+    <p>🌿 Preserving Traditional Healing Through Technology</p>
+</footer>
+
+</body>
+</html>

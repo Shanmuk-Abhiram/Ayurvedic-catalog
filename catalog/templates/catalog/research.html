@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Research</title>
+    <style>
+    body{
+       margin:0;
+    background:#e8f5e9;   /* light minimal green */
+    font-family: 'Segoe UI', sans-serif;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        min-height:100vh;
+    }
+
+    .container{
+        width:70%;
+        min-height:85vh;
+        background:white;
+        padding:50px;
+        border-radius:20px;
+        box-shadow:0 20px 40px rgba(0,0,0,0.1);
+        display:flex;
+        flex-direction:column;
+        justify-content:space-between;
+    }
+
+    h2{
+        text-align:center;
+        color:#2e7d32;
+        margin-bottom:30px;
+        font-size:28px;
+    }
+
+    p{
+        line-height:1.9;
+        color:#444;
+        font-size:17px;
+        text-align:justify;
+    }
+
+    ul{
+        line-height:1.9;
+        font-size:17px;
+    }
+
+    .pagination{
+        text-align:center;
+        margin-top:30px;
+    }
+
+    .pagination a{
+        text-decoration:none;
+        margin:0 10px;
+        padding:10px 18px;
+        background:#e8f5e9;
+        border-radius:8px;
+        color:#2e7d32;
+        font-weight:600;
+        font-size:16px;
+    }
+
+    .pagination a:hover{
+        background:#66bb6a;
+        color:white;
+    }
+.back-simple{
+    position:absolute;
+    top:20px;
+    right:30px;
+    background:#2e7d32;
+    color:white;
+    padding:8px 20px;
+    border-radius:25px;
+    text-decoration:none;
+    font-size:14px;
+    font-weight:500;
+    transition:0.2s ease;
+}
+
+.back-simple:hover{
+    background:#1b5e20;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<a href="{% url 'dashboard' %}" class="back-simple">← Back</a>
+<h2>🔬 Research - Page {{ page }}</h2>
+
+{% if page == 1 %}
+
+<p>
+📜 <strong>Ayurveda</strong> is one of the most ancient and systematically documented medical sciences in human history. 
+Its foundations are deeply rooted in classical Sanskrit scriptures that recorded centuries of clinical observations, 
+philosophical reasoning, experimental treatments, and holistic healing practices.
+</p>
+
+<p>
+🕉️ The knowledge of Ayurveda was preserved and transmitted by great sages (Rishis) who observed nature, 
+human physiology, psychology, and cosmic patterns. Through meditation, logic, and practical experience, 
+they developed a structured healthcare system focused on prevention, longevity, and balance.
+</p>
+
+<p>
+📚 The three most authoritative classical texts, collectively known as the 
+<strong>Brihat Trayi (The Great Trilogy)</strong>, form the research backbone of Ayurvedic science:
+</p>
+
+<ul>
+<li>📘 <strong>Charaka Samhita</strong> – Focuses on internal medicine (Kayachikitsa), pathology, diagnosis, pharmacology, and preventive healthcare principles.</li>
+<li>🔪 <strong>Sushruta Samhita</strong> – Describes surgical techniques, anatomy, plastic surgery methods, instruments, and trauma management.</li>
+<li>📗 <strong>Ashtanga Hridaya</strong> – Integrates the eight branches of Ayurveda into a systematic and practical medical framework.</li>
+</ul>
+
+<p>
+🔬 These texts are not merely philosophical writings — they include:
+</p>
+
+<ul>
+<li>🧠 Detailed understanding of human anatomy and physiology</li>
+<li>🩺 Classification of diseases with diagnostic criteria</li>
+<li>🌿 Extensive herbal pharmacology (Dravyaguna Shastra)</li>
+<li>⚖️ Dosha-based pathogenesis models</li>
+<li>🧪 Preparation methods of herbal and mineral formulations</li>
+<li>🛡 Immunity concepts such as <strong>Ojas</strong></li>
+<li>🔥 Digestive and metabolic theory centered around <strong>Agni</strong></li>
+</ul>
+
+<p>
+🏛️ Unlike many ancient systems that were purely ritualistic, Ayurveda adopted 
+a rational and observation-based approach. Physicians were trained to:
+</p>
+
+<ul>
+<li>👁 Observe patient constitution (Prakriti)</li>
+<li>🗣 Examine symptoms through questioning</li>
+<li>✋ Conduct physical examination</li>
+<li>📊 Analyze disease progression logically</li>
+</ul>
+
+<p>
+🌎 Over centuries, Ayurvedic scholars continuously expanded the knowledge base. 
+Numerous commentaries, regional texts, and research treatises were written, 
+demonstrating that Ayurveda evolved through continuous scholarly evaluation.
+</p>
+
+<p>
+📖 Manuscripts preserved in ancient universities such as Takshashila and Nalanda 
+show that Ayurveda was not only practiced clinically but also taught in structured academic settings.
+</p>
+
+<p>
+🧬 The research orientation of Ayurveda can be seen in its detailed disease causation model 
+(Samprapti), which explains how imbalance begins at a subtle level before manifesting as physical illness.
+</p>
+
+<p>
+✨ This scientific depth, textual documentation, and centuries-long clinical application 
+prove that Ayurveda is not merely traditional wisdom — it is a comprehensive, research-oriented 
+medical science with a strong theoretical and practical foundation.
+</p>
+
+{% elif page == 2 %}
+
+<p>
+🔬 <strong>Modern Scientific Validation of Ayurveda</strong> has significantly expanded over the past few decades. 
+With advancements in biomedical research, pharmacology, molecular biology, and clinical trials, 
+traditional Ayurvedic herbs and formulations are now being studied using contemporary scientific methods.
+</p>
+
+<p>
+🧪 Researchers across the world are analyzing the bioactive compounds present in Ayurvedic plants 
+to understand their mechanisms of action, therapeutic benefits, and safety profiles.
+This integration of ancient wisdom and modern laboratory science is strengthening the credibility of Ayurveda globally.
+</p>
+
+<p>
+🌿 Several classical herbs have gained strong scientific attention:
+</p>
+
+<ul>
+<li>
+🌿 <strong>Ashwagandha (Withania somnifera)</strong> – 
+Extensively studied for its adaptogenic properties. Clinical research suggests it helps in reducing cortisol levels, 
+managing stress, improving sleep quality, enhancing muscle strength, and supporting immune modulation.
+</li>
+
+<li>
+🧡 <strong>Turmeric (Curcumin)</strong> – 
+Contains the bioactive compound curcumin, widely researched for anti-inflammatory, antioxidant, 
+anti-cancer, and neuroprotective effects. It is studied in conditions like arthritis, metabolic syndrome, and inflammatory disorders.
+</li>
+
+<li>
+🧠 <strong>Brahmi (Bacopa monnieri)</strong> – 
+Investigated for cognitive enhancement, memory improvement, neuroprotection, and anxiety reduction. 
+Several randomized trials suggest its potential benefits in learning and mental clarity.
+</li>
+</ul>
+
+<p>
+📊 Research methodologies used in modern Ayurvedic validation include:
+</p>
+
+<ul>
+<li>🧬 Molecular docking and pharmacodynamic studies</li>
+<li>🧫 In-vitro cellular experiments</li>
+<li>🐁 Animal model investigations</li>
+<li>🏥 Randomized controlled clinical trials (RCTs)</li>
+<li>📈 Meta-analyses and systematic reviews</li>
+</ul>
+
+<p>
+🌎 Prestigious research institutions and universities are publishing peer-reviewed 
+studies on Ayurvedic formulations, particularly in areas such as:
+</p>
+
+<ul>
+<li>🛡 Immunity and preventive healthcare</li>
+<li>🩺 Metabolic and lifestyle disorders</li>
+<li>🧠 Neurological and cognitive health</li>
+<li>❤️ Cardiovascular protection</li>
+<li>🦠 Anti-microbial and antiviral properties</li>
+</ul>
+
+<p>
+⚖️ Importantly, modern research is also working toward standardization of dosage, 
+quality control, safety profiling, and pharmacovigilance to ensure global acceptance.
+</p>
+
+<p>
+✨ The growing body of scientific literature demonstrates that Ayurveda is not only 
+a traditional healing system but also a subject of rigorous scientific inquiry. 
+The collaboration between Ayurvedic scholars and biomedical scientists is paving 
+the way for integrative and evidence-based healthcare models.
+</p>
+
+{% elif page == 3 %}
+
+<p>
+🏛 <strong>Institutional & Governmental Support for Ayurveda</strong> has played a crucial role 
+in strengthening research, education, global recognition, and policy development. 
+Over the years, national and international organizations have actively promoted 
+Ayurveda through structured research programs, funding initiatives, and regulatory frameworks.
+</p>
+
+<p>
+🇮🇳 <strong>Ministry of AYUSH (Government of India)</strong> is the primary regulatory and 
+development authority responsible for promoting traditional systems of medicine including 
+Ayurveda, Yoga, Unani, Siddha, and Homeopathy.
+</p>
+
+<ul>
+<li>📚 Establishes educational standards for Ayurvedic colleges and universities</li>
+<li>🔬 Funds clinical trials and pharmacological research projects</li>
+<li>🌿 Promotes cultivation and conservation of medicinal plants</li>
+<li>📊 Develops evidence-based treatment protocols</li>
+<li>🌍 Encourages international collaboration and export promotion</li>
+</ul>
+
+<p>
+🌍 <strong>World Health Organization (WHO)</strong> has recognized the importance 
+of traditional medicine in global healthcare systems. Through the 
+<strong>WHO Traditional Medicine Strategy</strong>, efforts are made to:
+</p>
+
+<ul>
+<li>📖 Integrate traditional medicine into national healthcare policies</li>
+<li>🧪 Promote safety, efficacy, and quality standards</li>
+<li>📑 Encourage documentation and research transparency</li>
+<li>🏥 Support integrative healthcare models worldwide</li>
+</ul>
+
+<p>
+🏥 <strong>National Institute of Ayurveda (NIA)</strong> and other research bodies 
+serve as premier academic and research institutions dedicated to:
+</p>
+
+<ul>
+<li>🎓 Advanced postgraduate and doctoral education</li>
+<li>🔬 Clinical research and hospital-based trials</li>
+<li>🌿 Drug standardization and formulation research</li>
+<li>📘 Publication of scientific journals and research papers</li>
+</ul>
+
+<p>
+🧾 In addition to these, several councils and boards contribute to systematic research:
+</p>
+
+<ul>
+<li>🧬 Central Council for Research in Ayurvedic Sciences (CCRAS)</li>
+<li>🌱 National Medicinal Plants Board (NMPB)</li>
+<li>🏛 State-level AYUSH directorates</li>
+</ul>
+
+<p>
+💰 Government funding initiatives have expanded research into areas such as:
+</p>
+
+<ul>
+<li>🛡 Preventive healthcare and immunity enhancement</li>
+<li>🦠 Infectious disease management</li>
+<li>🧠 Non-communicable diseases (diabetes, hypertension)</li>
+<li>🧬 Genomic and Prakriti-based personalized medicine</li>
+</ul>
+
+<p>
+✨ The institutional framework ensures that Ayurveda evolves through 
+structured governance, regulatory monitoring, and scientific validation. 
+With strong policy backing and international cooperation, Ayurveda is 
+progressively being integrated into mainstream healthcare systems.
+</p>
+
+{% elif page == 4 %}
+
+<p>
+🌎 <strong>Global Expansion and International Integration of Ayurveda</strong> 
+has accelerated significantly in the 21st century. What was once primarily 
+practiced in the Indian subcontinent is now recognized as a complementary 
+and integrative healthcare system across multiple continents.
+</p>
+
+<p>
+🏥 Many countries are establishing <strong>integrative hospitals</strong> 
+that combine Ayurvedic therapies with modern allopathic medicine. 
+This collaborative approach aims to:
+</p>
+
+<ul>
+<li>🌿 Provide holistic treatment alongside conventional diagnostics</li>
+<li>🩺 Support chronic disease management with lifestyle-based interventions</li>
+<li>🛡 Strengthen preventive healthcare and immunity programs</li>
+<li>⚖️ Reduce side effects through complementary therapies</li>
+</ul>
+
+<p>
+📚 <strong>International academic collaborations</strong> are increasing between 
+Ayurvedic universities and global research institutions. Joint research programs focus on:
+</p>
+
+<ul>
+<li>🧬 Molecular validation of herbal compounds</li>
+<li>🧪 Clinical trials on standardized Ayurvedic formulations</li>
+<li>📊 Comparative effectiveness research</li>
+<li>🌱 Sustainable medicinal plant cultivation</li>
+</ul>
+
+<p>
+🧪 Evidence-based herbal studies are being published in peer-reviewed 
+international journals, particularly in areas such as:
+</p>
+
+<ul>
+<li>🧠 Mental health and stress management</li>
+<li>❤️ Cardiovascular and metabolic disorders</li>
+<li>🦠 Immune system modulation</li>
+<li>🔥 Anti-inflammatory and antioxidant research</li>
+</ul>
+
+<p>
+🌍 Ayurveda has also expanded into global wellness industries, 
+including Panchakarma centers, Ayurvedic nutrition programs, 
+herbal nutraceuticals, and personalized lifestyle consultations.
+</p>
+
+<p>
+✈️ Countries across Europe, North America, Australia, and Southeast Asia 
+are incorporating Ayurveda into complementary medicine frameworks, 
+supported by regulatory guidelines and certification programs.
+</p>
+
+<p>
+✨ Today, Ayurveda is no longer viewed solely as traditional knowledge 
+but as a globally relevant healthcare model that emphasizes prevention, 
+personalized medicine, sustainability, and holistic well-being.
+Its integration into international medical discussions marks a significant 
+milestone in the evolution of global healthcare systems.
+</p>
+
+
+{% elif page == 5 %}
+
+<p>
+💚 <strong>The Future of Ayurvedic Research</strong> is entering a transformative era 
+where ancient medical wisdom is being integrated with cutting-edge scientific technologies. 
+The convergence of genomics, artificial intelligence, systems biology, and preventive medicine 
+is opening new frontiers for Ayurveda in global healthcare.
+</p>
+
+<p>
+🧬 <strong>Genomics & Prakriti-Based Research</strong> is one of the most promising areas. 
+Ayurveda classifies individuals based on Prakriti (constitutional types: Vata, Pitta, Kapha), 
+and modern genetic research is now exploring correlations between these classifications 
+and genetic expression patterns.
+</p>
+
+<ul>
+<li>🧪 Studying gene expression differences across Prakriti types</li>
+<li>🧬 Personalized medicine models based on constitutional profiling</li>
+<li>📊 Integration of bioinformatics with Ayurvedic diagnostics</li>
+<li>🔍 Systems biology approaches to understand Dosha imbalance</li>
+</ul>
+
+<p>
+🛡 <strong>Preventive & Predictive Healthcare Models</strong> are another major focus. 
+Unlike reactive medicine, Ayurveda emphasizes early detection of imbalance 
+before disease manifests clinically.
+</p>
+
+<ul>
+<li>⚖️ Lifestyle-based disease prevention strategies</li>
+<li>🥗 Personalized diet and nutrition planning</li>
+<li>🧘 Stress reduction and mind-body balance programs</li>
+<li>📈 Risk prediction models for chronic diseases</li>
+</ul>
+
+<p>
+🌱 <strong>Sustainable Medicinal Plant Research</strong> is gaining importance as global 
+demand for herbal medicine increases. Scientific efforts are being directed toward:
+</p>
+
+<ul>
+<li>🌿 Conservation of endangered medicinal species</li>
+<li>🧫 Standardization of cultivation practices</li>
+<li>🧪 Quality control and phytochemical analysis</li>
+<li>♻️ Eco-friendly extraction and processing technologies</li>
+</ul>
+
+<p>
+🤖 Emerging technologies like Artificial Intelligence (AI) and Machine Learning 
+are being explored to:
+</p>
+
+<ul>
+<li>📊 Analyze classical Ayurvedic texts digitally</li>
+<li>🔬 Identify new therapeutic combinations</li>
+<li>🩺 Support clinical decision-making systems</li>
+<li>📚 Build large Ayurvedic research databases</li>
+</ul>
+
+<p>
+🌍 The future also includes global regulatory harmonization, 
+evidence-based integration into mainstream hospitals, and 
+large-scale multicenter clinical trials.
+</p>
+
+<p>
+✨ The integration of ancient Ayurvedic philosophy with modern biomedical science 
+is shaping a healthcare model that is preventive, personalized, sustainable, 
+and holistic. As research continues to evolve, Ayurveda is poised to play a 
+significant role in the future of global integrative medicine.
+</p>
+
+{% endif %}
+
+<div class="pagination">
+    <a href="{% url 'research' %}">1</a>
+    <a href="{% url 'research_page' 2 %}">2</a>
+    <a href="{% url 'research_page' 3 %}">3</a>
+    <a href="{% url 'research_page' 4 %}">4</a>
+    <a href="{% url 'research_page' 5 %}">5</a>
+</div>
+
+</div>
+
+</body>
+</html>

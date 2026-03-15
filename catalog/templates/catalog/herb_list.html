@@ -1,0 +1,31 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Herbs</title>
+    <link rel="stylesheet" href="{% static 'catalog/style.css' %}">
+</head>
+<body>
+
+<header class="header">
+    <h2>🌿 Ayurvedic Herbs</h2>
+    <a href="{% url 'dashboard' %}" class="header-back">
+        ← Back
+    </a>
+</header>
+
+<div class="herb-container">
+    {% for herb in herbs %}
+    <div class="card">
+        <h3>{{ herb.name }}</h3>
+        <p>Category: {{ herb.category }}</p>
+
+        <a href="{% url 'herb_detail' herb.id %}" class="view-btn">
+            View Details
+        </a>
+    </div>
+    {% endfor %}
+</div>
+
+</body>
+</html>
